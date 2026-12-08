@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.nenv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+InboxPilot-AI/
+.venv/
+.nenv/
+__pycache__/
+.env

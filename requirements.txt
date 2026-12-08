@@ -1,0 +1,9 @@
+
+# InboxPilot AI - Project Dependencies
+
+# Core runtime dependencies
+pandas==3.1.2
+openpyxl==3.1.5
+
+# Testing dependency
+pytest==9.2.0
